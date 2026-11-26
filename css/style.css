@@ -193,3 +193,92 @@ body{
     font-weight: bold;
     text-decoration: none;
 }
+
+
+#learn-introduction {
+    text-align: center;
+    padding: 40px 0;
+    color: white;
+}
+
+
+#learning-layout {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+
+.learning-sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    background-color: #3B76C1;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.learning-sidebar h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.learning-sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.learning-sidebar a:hover {
+    background-color: #1760EF;
+}
+
+
+.learning-content {
+    flex: 1;
+    min-width: 0;
+     text-align: center;
+}
+
+.learning-article {
+    background-color: #6B9CDD;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.learning-article h2 {
+    margin-bottom: 20px;
+}
+
+.email-image {
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    margin: 0 auto 25px;
+}
+
+
+.article-text {
+    line-height: 1.7;
+    text-align: center;
+}
+
+.email-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.learning-sidebar a.active {
+    background-color: #1760EF;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+}
