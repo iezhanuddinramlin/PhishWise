@@ -132,6 +132,9 @@ body{
     padding: 30px 20px;
     text-align: center;
     margin-top: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;    
 }
 
 .footer-links {
