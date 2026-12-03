@@ -29,12 +29,92 @@
         </nav>
     </header>
     <main>
-        <section id="introduction" class="container">
-            <div class="intro-content">
-                <h2>Quiz</h2>
-                <p>Quiz content</p>
+        
+<section id="quiz-container" class="container">
+
+    <div id="question-screen" class="quiz-screen">
+
+        <div class="quiz-progress">
+            <p id="question-number">Question 1 of 9</p>
+
+            <div class="progress">
+                <div id="progress-bar"
+                     class="progress-bar"
+                     role="progressbar"
+                     style="width: 11.11%">
+                </div>
             </div>
-        </section>
+        </div>
+
+        <div class="quiz-card">
+
+            <h2>Look closely at the email below.
+                What seems suspicious about it?
+            </h2>
+
+            <div class="quiz-image">
+                <img id="email-image"
+                     src="assets/images/quiz/q1_F.jpg"
+                     alt="Email example for the quiz">
+            </div>
+
+            <div class="quiz-options">
+                <button type="button" id="real-btn">
+                    Real
+                </button>
+
+                <button type="button" id="fake-btn">
+                    Fake
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div id="feedback-screen" class="quiz-screen" hidden>
+
+        <div class="quiz-card">
+
+            <h2>Not quite!</h2>
+
+            <p id="feedback-message">
+                Explanation of why the selected answer was incorrect.
+            </p>
+
+            <button type="button" id="next-btn">
+                Next Question
+            </button>
+
+        </div>
+    </div>
+
+
+    <div id="results-screen" class="quiz-screen" hidden>
+
+        <div class="quiz-card">
+
+            <h2>Your Final Score: <span id="final-score">0/9</span></h2>
+
+            <h3 id="final-level">Beginner</h3>
+
+            <p id="result-message">
+                Your performance feedback will appear here.
+            </p>
+
+            <button type="button" id="retry-btn">
+                Try Again
+            </button>
+
+            <a href="landingPage.html" class="back-home-btn">
+                Back to Home
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
     </main>
     <footer class="site-footer">
         <div class="footer-links">
@@ -48,5 +128,6 @@
         </p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/quiz.js"></script>
 </body>
 </html>
