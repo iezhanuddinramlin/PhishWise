@@ -23,7 +23,28 @@ const questions = [
         image: "assets/images/quiz/q5_R.jpg",
         answer: "real",
         explanation: "Add the explanation for email 5."
-    }]
+    },
+    {
+        image: "assets/images/quiz/q6_F.jpg",
+        answer: "fake",
+        explanation: "Add the explanation for email 6."
+    },
+    {
+        image: "assets/images/quiz/q7_F.jpg",
+        answer: "fake",
+        explanation: "Add the explanation for email 7."
+    },
+    {
+        image: "assets/images/quiz/q8_F.jpg",
+        answer: "fake",
+        explanation: "Add the explanation for email 8."
+    },
+    {
+        image: "assets/images/quiz/q9_R.png",
+        answer: "real",
+        explanation: "Add the explanation for email 9."
+    }
+]
     
 
 let currentQuestion = 0;
@@ -103,6 +124,25 @@ function moveToNextQuestion() {
     }
 }
 
+function displayResults() {
+
+    questionScreen.hidden = true;
+    feedbackScreen.hidden = true;
+    resultsScreen.hidden = false; 
+
+    document.getElementById("final-score").textContent = `${score} out of ${questions.length}.`;
+    let quizGrade = "";
+
+    if (score == questions.length) {
+        quizGrade = "Master";
+    } else if (score >= questions.length * (2/3)) {
+        quizGrade = "Intermediate";
+    } else if (score >= questions.length * (1/3)) {
+        quizGrade = "Beginner";
+    }
+
+    document.getElementById("final-level").textContent = `Grade: ${quizGrade}`;
+}
 
 realButton.addEventListener("click", function() {
     checkAnswer("real");
