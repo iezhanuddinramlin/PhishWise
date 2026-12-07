@@ -784,3 +784,8 @@ header {
     padding: 20px;
 }
 
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 5fr);
+    gap: 25px 20px;
+}
