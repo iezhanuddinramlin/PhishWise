@@ -7,17 +7,17 @@ const questions = [
     {
         image: "assets/images/quiz/q2_F.jpg",
         answer: "fake",
-        explanation: "Replace this with an explanation of why email 2 is genuine."
+        explanation: "It is a fake email beacuse of the wrongly spelled email domain. This one can be a hard one especially if you dont know the right spelling for the given domain"
     },
     {
         image: "assets/images/quiz/q3_F.jpg",
         answer: "fake",
-        explanation: "Replace this with an explanation of the warning signs in email 3."
+        explanation: "It is fake because of the urgency within the email to try and get the user to share their payment details"
     },
     {
         image: "assets/images/quiz/q4_R.jpg",
         answer: "real",
-        explanation: "Add the explanation for email 4."
+        explanation: "The email is real because the email domain is spelled correctly"
     },
     {
         image: "assets/images/quiz/q5_R.jpg",
@@ -27,7 +27,7 @@ const questions = [
     {
         image: "assets/images/quiz/q6_F.jpg",
         answer: "fake",
-        explanation: "Add the explanation for email 6."
+        explanation: "It is fake because of the urgency within the email to try and get the user to claim the given offer, wich would probably involve the user to share their personal details"
     },
     {
         image: "assets/images/quiz/q7_F.jpg",
@@ -42,7 +42,7 @@ const questions = [
     {
         image: "assets/images/quiz/q9_R.png",
         answer: "real",
-        explanation: "Add the explanation for email 9."
+        explanation: "The sender is displayed as Apple with an Apple domain email address, and the email includes consistent branding, product information and an unsubscribe option. These are clues that support it being a genuine marketing email."
     }
 ]
     
