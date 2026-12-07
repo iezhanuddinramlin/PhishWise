@@ -2,7 +2,7 @@ const questions = [
     {
         image: "assets/images/quiz/q1_F.jpg",
         answer: "fake",
-        explanation: "Replace this with an explanation of the warning signs in email 1."
+        explanation: "Details are bare and the phone number on  the bottom is not a business number but a personal phone number. Most companies would have a dedicated landline number starting with 0191. Also doesnt call the user by name just says hi. Vagueness"
     },
     {
         image: "assets/images/quiz/q2_F.jpg",
@@ -22,7 +22,7 @@ const questions = [
     {
         image: "assets/images/quiz/q5_R.jpg",
         answer: "real",
-        explanation: "Add the explanation for email 5."
+        explanation: "Argos is real as its got verified email domain, does not ask for the user to do anything and is literally a receipt."
     },
     {
         image: "assets/images/quiz/q6_F.jpg",
@@ -32,12 +32,12 @@ const questions = [
     {
         image: "assets/images/quiz/q7_F.jpg",
         answer: "fake",
-        explanation: "Add the explanation for email 7."
+        explanation: "The email domain is fake, and the button is fake as you do not need to sign in to redeem a bake. The user would know its automatically added to their app."
     },
     {
         image: "assets/images/quiz/q8_F.jpg",
         answer: "fake",
-        explanation: "Add the explanation for email 8."
+        explanation: "This is fake as it's got signs of urgency, asks for important documents that your employer would not ask you out of the blue. "
     },
     {
         image: "assets/images/quiz/q9_R.png",

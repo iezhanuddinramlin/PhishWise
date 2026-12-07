@@ -787,3 +787,26 @@ header {
     grid-template-columns: repeat(1, 5fr);
     gap: 25px 20px;
 }
+
+#faq-section .col {
+    background-color: #9ca3ad;
+    color: #090000;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #9ca3ad;
+}
+
+#faq-section h3 {
+    color: #315B8B;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+#faq-section p {
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+#faq-section a {
+    color: #1760EF;
+}
