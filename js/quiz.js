@@ -137,7 +137,7 @@ function displayResults() {
         quizGrade = "Master";
     } else if (score >= questions.length * (2/3)) {
         quizGrade = "Intermediate";
-    } else if (score >= questions.length * (1/3)) {
+    } else {
         quizGrade = "Beginner";
     }
 
