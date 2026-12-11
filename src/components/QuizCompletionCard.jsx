@@ -1,0 +1,96 @@
+import Trophy from "../assets/quiz/trophy.png"
+import { Link } from "react-router-dom"
+
+function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
+
+    const displayUserLevel = (score) => {
+        if (score <= 3) {
+            return "Beginner";
+        } else if (score >= 4 && score <= 6) {
+            return "Amateur";
+        } else if (score >= 7 && score <=9) {
+            return "Expert";
+        }
+    }
+
+    const displayUserDescription = (score) => {
+        if (score <= 3) {
+            return "Great job! You demonstrated great understanding of phishing tactics and able to recognise them with confidence.";
+        } else if (score >= 4 && score <= 6) {
+            return "You performance was satisfactory.";
+        } else if (score >= 7 && score <= 9) {
+            return "WOW!";
+        }
+    }
+
+    return (
+        <>
+            <div className="flex flex-col items-center gap-6">
+
+                <img src={Trophy} className="size-50 mt-6" />
+
+                <div className="">
+                    <h1 className="font-extrabold text-4xl text-center">
+                        Your Final Score: {score}/{totalQuestions} 
+                    </h1>
+                </div>
+
+                <div className="w-fit bg-[#2F578C] rounded-4xl p-6 shadow-xl">
+                    <div className="relative flex items-center justify-center">
+                        <div className="p-6">
+                            <svg width="100" height="100" viewBox="0 0 100 100" className="transform rotate-[-90deg]">
+
+                                <circle
+                                cx="50"
+                                cy="50"
+                                r="46"
+                                stroke="#e5e7eb"
+                                stroke-width="8"
+                                fill="none"
+                                />
+
+                                <circle
+                                cx="50"
+                                cy="50"
+                                r="46"
+                                stroke="currentColor"
+                                stroke-width="8"
+                                fill="none"
+                                stroke-dasharray="289"
+                                stroke-dashoffset={Math.round(289 * (1 - score / totalQuestions))}
+                                stroke-linecap="round"
+                                className="text-[#155EEF] transition-all duration-500"
+                                />
+                            </svg>
+
+                            <p className="">{Math.round((score / totalQuestions) * 100)}%</p>
+                        </div>
+
+                        <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
+
+                        <div className="flex flex-col items-center gap-6 p-6">
+                            <h1 className="font-extrabold text-4xl text-center">{displayUserLevel(score)}</h1>
+                            <p className="font-light text-center">{displayUserDescription(score)}</p>
+                        </div>
+
+                        <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
+
+                        <div className="p-6">
+                            <h2 className="text-center">Questions Breakdown:</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="flex gap-10">
+                        <button type="button" onClick={resetQuiz} className="bg-[#155EEF] rounded-4xl text-white font-light p-4 px-8 shadow-xl">Try Again</button>
+                    <Link to="/">
+                        <button type="button" className="rounded-4xl text-white font-light p-4 outline-white outline outline-solid shadow-xl">Back to Home</button>
+                    </Link>   
+                </div> 
+
+            </div>
+        </>
+    )
+}
+
+export default QuizCompletionCard
