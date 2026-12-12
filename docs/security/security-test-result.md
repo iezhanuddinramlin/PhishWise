@@ -25,3 +25,57 @@ Sec-01-02 <img width="1919" height="917" alt="Screenshot 2026-12-07 223829" src=
 Sec-01-03 <img width="1902" height="967" alt="Screenshot 2026-12-07 223013" src="https://github.com/user-attachments/assets/3234e997-4d38-4eac-bb13-eb5a5b6b37ec" />
 Sec-01-04 <img width="1915" height="909" alt="Screenshot 2026-12-07 230225" src="https://github.com/user-attachments/assets/f5c13d31-825a-4249-a5fd-1cd21de8911c" />
 
+## SEC-05 Third-Party Libraries
+
+Date: 12/12/2026
+Role: Cyber Security Consultant
+Environment: Localhost (VS Code, main branch)
+Browser: Google Chrome
+
+### Files tested
+act_of_urgency_disguise.html
+faq.html
+landingPage.html
+learn.html
+phishing_emails.html
+quiz.html
+suspiciousLinks.html
+
+Expected result: All libraries are from trusted sources
+
+### Actual Result for the Testing
+Actual Result
+
+All 7 pages load Bootstrap from jsDelivr over HTTPS.
+The Bootstrap versions do not match. The CSS uses version 5.3.9 on all 7 pages, but the JS uses version 5.3.8 on all 7 pages.
+Snyk lists version 5.3.9 as the latest release, with no known security issues and a health score of 95/100.
+None of the Bootstrap links have an integrity attribute, so there is no Subresource Integrity (SRI) check.
+
+Recommendation
+
+Developer to update the Bootstrap JS from version 5.3.8 to version 5.3.9 on all 7 pages, so it matches the CSS.
+Developer to add integrity attributes to all Bootstrap links.
+
+Retesting
+
+After the developers update the pages, recheck all 7 pages to confirm that the CSS and JS both use version 5.3.9 and that every Bootstrap link has an integrity attribute.
+### Status
+Pass with recommendations
+
+### Recommendation
+Recommendation
+
+Changes required:
+
+Change the Bootstrap JS link on all 7 pages from version 5.3.8 to version 5.3.9, so that the JS and CSS use the same version.
+Add an integrity attribute (SRI) to every Bootstrap link. jsDelivr publishes the hash for each file, so developers can copy it from there.
+
+Responsible: Developer (Mathew / the development team)
+
+Priority: Medium. No vulnerabilities are currently known, but both changes follow best practice. SRI also means visitors' browsers will refuse a Bootstrap file that has been altered on the CDN.
+
+### Retesting
+After the developers have updated the links, search all files for bootstrap@ again to confirm that the Bootstrap JS uses version 5.3.9 on all 7 pages and that every Bootstrap link has an integrity attribute. If both checks are met, change the status to Pass and add a screenshot of the new search results as evidence.
+
+### Evidence
+Sec-05-01<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/f07904ce-20e6-4130-933c-65a03cba801f" />
