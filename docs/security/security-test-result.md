@@ -70,7 +70,7 @@ Changes required:
 Change the Bootstrap JS link on all 7 pages from version 5.3.8 to version 5.3.9, so that the JS and CSS use the same version.
 Add an integrity attribute (SRI) to every Bootstrap link. jsDelivr publishes the hash for each file, so developers can copy it from there.
 
-Responsible: Developer (Mathew / the development team)
+Responsible: Developer (Mathew / Clinton)
 
 Priority: Medium. No vulnerabilities are currently known, but both changes follow best practice. SRI also means visitors' browsers will refuse a Bootstrap file that has been altered on the CDN.
 
