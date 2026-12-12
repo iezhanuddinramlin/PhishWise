@@ -75,7 +75,7 @@ Responsible: Developer (Mathew / the development team)
 Priority: Medium. No vulnerabilities are currently known, but both changes follow best practice. SRI also means visitors' browsers will refuse a Bootstrap file that has been altered on the CDN.
 
 ### Retesting
-After the developers have updated the links, search all files for bootstrap@ again to confirm that the Bootstrap JS uses version 5.3.9 on all 7 pages and that every Bootstrap link has an integrity attribute. If both checks are met, change the status to Pass and add a screenshot of the new search results as evidence.
+Retesting will be completed after the developers update the links. All files will be searched for bootstrap@ again to confirm that the Bootstrap JS uses version 5.3.9 on all 7 pages and that every Bootstrap link has an integrity attribute. If both checks pass, the status will be changed to Pass and a screenshot of the new search results will be added as evidence.
 
 ### Evidence
 Sec-05-01<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/f07904ce-20e6-4130-933c-65a03cba801f" />
