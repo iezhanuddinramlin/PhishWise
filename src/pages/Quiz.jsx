@@ -27,11 +27,11 @@ function Quiz () {
         <>
             {currentQuestion < Questions.length ? (
                 <>
-                    <div className="bg-neutral-200 rounded-full m-10 shadow-xl">
+                    <div className="bg-white/25 rounded-full mx-10 mt-6 shadow-xl">
                         <div className="bg-[#155EEF] h-2 rounded-full" style={{ width: Questions[currentQuestion].progressbar }}></div>
                     </div>
 
-                    <div className="flex">
+                    <div className="flex justify-between mx-10">
                         <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-2 m-6">
                             <p className="font-bold">
                                 Question {Questions[currentQuestion].id}/9

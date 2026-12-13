@@ -3,6 +3,7 @@ import ArgosEmail from "../assets/quiz/Argos_R.jpg"
 import SpotlightCard from '../components/ui/SpotlightCard'
 import HeroSection from "../components/Hero.jsx"
 import SpecularButton from "../components/ui/SpecularButton"
+import { Link } from "react-router-dom"
 import { motion } from "motion/react";
 
 const secondVariants = {
@@ -61,28 +62,32 @@ function Home () {
                                 <p className="text-2xl font-extralight">Build you phishing awareness one question at a time.</p>
                             </div>
                         </div>
-                        <div className="flex flex-col items-stretch">
-                            <SpecularButton
-                                size="lg"
-                                radius={18}
-                                tint="#155eff"
-                                tintOpacity={0.4}
-                                textColor="#ffffff"
-                                lineColor="#155eff"
-                                baseColor="#155eff"
-                                intensity={1}
-                                idleIntensity={0.35}
-                                shineSize={10}
-                                shineFade={34}
-                                thickness={1.2}
-                                glow={1}
-                                followMouse
-                                proximity={250}
-                                onClick={() => console.log('clicked')}
-                            >
-                            Get Started
-                            </SpecularButton>
-                        </div>  
+
+                        <div className="w-full">
+                            <Link to="/quiz" className="block w-full">
+                                <SpecularButton
+                                    size="lg"
+                                    radius={18}
+                                    tint="#155eff"
+                                    tintOpacity={0.4}
+                                    textColor="#ffffff"
+                                    lineColor="#155eff"
+                                    baseColor="#155eff"
+                                    intensity={1}
+                                    idleIntensity={0.35}
+                                    shineSize={10}
+                                    shineFade={34}
+                                    thickness={1.2}
+                                    glow={1}
+                                    followMouse
+                                    proximity={250}
+                                    onClick={() => console.log('clicked')} 
+                                    className="w-full"
+                                >
+                                Get Started
+                                </SpecularButton>
+                            </Link>
+                        </div>
                     </div>
                     </SpotlightCard>
                 </div>

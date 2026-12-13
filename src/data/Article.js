@@ -7,13 +7,15 @@ const Articles = [
         description: "Learn how to recognise suspicious emails and protect yourself from phishing attacks.",
         sections: [
             {
+                sectionID: "what-is-phishing",
                 heading: "What is Phishing",
                 content: [
-                    "Phishing is the activity of criminals posing as someone you trust, such as your ban, a delivery servicxe and your university. The main goal is to infect your device with malware, your password or your money.",
+                    "Phishing is the activity of criminals posing as someone you trust, such as your bank, a delivery service and your university. The main goal is to infect your device with malware, your password or your money.",
                     "Between coursework updates, your inbox is full of emails about finance, course changes and accommodations notices. Knowing this, scammers hide fake emails among the real ones. Busy schedules and habitual email use can be susceptible to phishing. According to research conducted by Vishwanth et al., (2011), we tend to skim emails and respond automatically, the more emails you receive the more likely to make mistakes."
                 ]
             },
             {
+                sectionID: "red-flags-to-check-before-responding",
                 heading: "Red flags to check before responding:",
                 content: [ 
                     {
@@ -39,24 +41,27 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "scenario",
                 heading: "Scenario",
                 content: [
                     "You get an email from library service mentioning you owe £50 in fines and your account will be suspended if you do not open the attached invoice.",
-                    "The email is from notices@library-support.example, the emails are not your University domain. The email is from the wrong sender, threads and surprise attachment, that is three red flags.",
+                    "The email is from notices@library-support.example, the emails are not your University domain. The email is from an unfamiliar sender, threats and surprise attachment, that is three red flags.",
                     "Do not open it, log in your university library account using your login details or contact the library with details from the university website.",
-                    "A research conducted by Buravicius, Taib and Han (2022), tested how common warning signs and time pressure affects whether people spot phishing or not. Many participants struggled to distinguish phishing emails from genuine emails."
+                    "Research conducted by Buravicius, Taib and Han (2022), tested how common warning signs and time pressure affects whether people spot phishing or not. Many participants struggled to distinguish phishing emails from genuine emails."
                 ]
             },
             {
+                sectionID: "stay-safe-and-report-it",
                 heading: "Stay Safe and Report It:",
                 content: [
                     "Pause before clicking open or reply.",
                     "Turn on multi-factor authentication wherever possible.",
-                    "Report any suspesious email to your university IT service desk or forward them to report@phishing.gov.uk (NCSC).",
+                    "Report any suspicious email to your university IT service desk or forward them to report@phishing.gov.uk (NCSC).",
                     "If you already clicked or opened something, tell the IT support and if typed in a password change your password from a device you trust."
                 ]
             },
             {
+                sectionID: "test-your-knowledge",
                 heading: "Test Your Knowledge",
                 content: [
                     {
@@ -79,8 +84,9 @@ const Articles = [
         title: "How to Spot Suspicious Links",
         category: "Website and URL Security",
         description: "Learn how to spot malicious patterns before clicking any URL links from the internet.",
-        content: [
+        sections: [
             {
+                sectionID: "why-do-links-matter",
                 heading: "Why do links matter?",
                 content: [
                     "The majority of phishing attempts end with a fake login page. It can perfectly replicate the colours, layout and logo of your university, so the appearance alone will not tell you it is fake.",
@@ -89,6 +95,7 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "how-to-read-a-web-address",
                 heading: "How to read a web address",
                 content: [
                     "Example: https://portal.uni.example/student:",
@@ -100,6 +107,7 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "red-flags",
                 heading: "Red Flags",
                 content: [
                     "Your university name is in the wrong place: At the start of a different domain or after the /.",
@@ -108,8 +116,11 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "scenario",
                 heading: "Scenario",
-                content: "You receive an email which says your campus WiFi access run out today, with link that reads login.uni.example. You press and pause it, the preview shows https: //uni.example.wifi-renwtest/login. You found that is not your university WiFi, check the university Wi-Fi status directly through the university website."
+                content: [
+                    "You receive an email which says your campus WiFi access run out today, with link that reads login.uni.example. You press and pause it, the preview shows https: //uni.example.wifi-renwtest/login. You found that is not your university WiFi, check the university Wi-Fi status directly through the university website."
+                ]    
             },
 
         ]
@@ -117,11 +128,12 @@ const Articles = [
     {
         id: 3,
         slug: "how-cybercriminal-use-urgency-and-impersonation",
-        title: "How Cybercriminal Use Urgency and impersonation",
+        title: "How Cybercriminals Use Urgency and Impersonation",
         category: "Social Engineering",
-        description: "Learn how cybercriminals use social engineering exploitation for their leverage.",
-        content: [
+        description: "Learn how cybercriminals use social engineering exploitation to manipulate their victims.",
+        sections: [
             {
+                sectionID: "how",
                 heading: "How?",
                 content: [
                     "Not every cyber-attack requires sophisticated technology. Most of the attackers just need you to trust the wrong person.  Tricking people into giving over information or doing something risky, this is called social engineering. Scammers sometimes pretend to be someone you trust, such as your university IT department, your bank or professor.",
@@ -129,6 +141,7 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "scenario",
                 heading: "Scenario",
                 content: [
                     "You received a message from “module leader”, that they are tied up in a meeting and need a quick help to purchase £50 worth gift cards as prizes for students and forward the codes? and they will pay you the amount back.",
@@ -136,12 +149,14 @@ const Articles = [
                 ]
             },
             {
+                sectionID: "evidence-from-research",
                 heading: "Evidence from Research:",
                 content: [
                     "According to Auton and Sturman (2025), The people who had more time to evaluate phishing emails were better at identifying phishing emails. However, having less time did not influence the effectiveness of individual techniques. Moreover, according to Ferreira and Teles (2019), the most common types of manipulative techniques that are used in phishing emails include emotions, authority and trust appeals."
                 ]
             },
             {
+                sectionID: "stay-safe-and-report",
                 heading: "Stay Safe and Report",
                 content: [
                     "- Always check who you are dealing with.",
