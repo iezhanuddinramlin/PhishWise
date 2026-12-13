@@ -1,5 +1,5 @@
 import CardNav from "./CardNav";
-import logo from "../assets/P.png";
+import PhishWiseLogo from "../assets/P.png";
 
 const items = [
   {
@@ -29,16 +29,16 @@ const items = [
 function Navbar() {
   return (
     <CardNav
-      logo={logo}
-      logoAlt="PhishWise"
+      logo={PhishWiseLogo}
+      logoAlt="PhishWise Logo"
       logoHref="/"
       items={items}
       cta={{
         label: "Get started",
         href: "/learn"
       }}
-      theme="light"
-      surface="solid"
+      theme="dark"
+      surface="glass"
       accentColor="#155EEF"
       cardEffect="fade"
       openOn="click"

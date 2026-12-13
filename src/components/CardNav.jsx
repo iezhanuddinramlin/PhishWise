@@ -23,7 +23,7 @@ const THEMES = {
     '--cn-cta-hover': 'brightness(0.94)'
   },
   light: {
-    '--cn-panel': 'rgba(244, 244, 246, 0.84)',
+    '--cn-panel': 'rgba(244, 244, 246, 0.55)',
     '--cn-solid': '#f4f4f6',
     '--cn-edge': 'rgba(24, 24, 27, 0.07)',
     '--cn-highlight': 'rgba(255, 255, 255, 0.95)',
@@ -510,7 +510,10 @@ const CardNav = ({
 
           {logo && (
             <Link to={logoHref} className={LOGO} aria-label={logoAlt}>
-              {typeof logo === 'string' ? <img src={logo} alt="" draggable={false} /> : logo}
+              {typeof logo === 'string' ? <img src={logo} className="rounded-sm" alt="" draggable={false} /> : logo}
+              <span className="text-lg font-semibold inline-block bg-gradient-to-r from-[#F9F9F8] to-[#ECECEB] bg-clip-text text-transparent mx-3">
+                PhishWise
+            </span>
             </Link>
           )}
 

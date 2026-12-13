@@ -1,5 +1,12 @@
 import Trophy from "../assets/quiz/trophy.png"
 import { Link } from "react-router-dom"
+import DonutScore from "./ui/donut-chart.jsx"
+import BlurText from "./animations/BlurText"
+import SpotlightCard from "./ui/SpotlightCard"
+
+const handleAnimationComplete = () => {
+  console.log('Animation completed!');
+};
 
 function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
 
@@ -35,33 +42,10 @@ function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
                     </h1>
                 </div>
 
-                <div className="w-fit bg-[#2F578C] rounded-4xl p-6 shadow-xl">
+                <SpotlightCard className="rounded-4xl p-10 mx-40 shadow-xl" theme="dark" spotlightColor="#ffffff" intensity={0.15} spotlightSize={240} softness={0.7} shape="circle" borderGlow={0.6} proximity={80} smoothing={0.3} grain={0} ambient={false} flare>
                     <div className="relative flex items-center justify-center">
                         <div className="p-6">
-                            <svg width="100" height="100" viewBox="0 0 100 100" className="transform rotate-[-90deg]">
-
-                                <circle
-                                cx="50"
-                                cy="50"
-                                r="46"
-                                stroke="#e5e7eb"
-                                stroke-width="8"
-                                fill="none"
-                                />
-
-                                <circle
-                                cx="50"
-                                cy="50"
-                                r="46"
-                                stroke="currentColor"
-                                stroke-width="8"
-                                fill="none"
-                                stroke-dasharray="289"
-                                stroke-dashoffset={Math.round(289 * (1 - score / totalQuestions))}
-                                stroke-linecap="round"
-                                className="text-[#155EEF] transition-all duration-500"
-                                />
-                            </svg>
+                            <DonutScore size={160} progress={Math.round((score / totalQuestions) * 100 )} gap={20} showValue />
 
                             <p className="">{Math.round((score / totalQuestions) * 100)}%</p>
                         </div>
@@ -69,8 +53,42 @@ function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
                         <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
 
                         <div className="flex flex-col items-center gap-6 p-6">
-                            <h1 className="font-extrabold text-4xl text-center">{displayUserLevel(score)}</h1>
-                            <p className="font-light text-center">{displayUserDescription(score)}</p>
+                            <BlurText
+                                text={displayUserLevel(score)}
+                                effect="tilt"
+                                animateBy="letters"
+                                direction="bottom"
+                                staggerFrom="start"
+                                trigger="view"
+                                delay={10}
+                                stepDuration={0.45}
+                                blur={8}
+                                distance={40}
+                                onAnimationComplete={handleAnimationComplete}
+                                className="text-2xl mb-8"
+                                loop={false}
+                                loopDelay={2}
+                                focusOnHover={false}
+                                fromColor="#155eff"
+                            />
+                            <BlurText
+                                text={displayUserDescription(score)}
+                                effect="tilt"
+                                animateBy="letters"
+                                direction="bottom"
+                                staggerFrom="start"
+                                trigger="view"
+                                delay={10}
+                                stepDuration={0.45}
+                                blur={8}
+                                distance={40}
+                                onAnimationComplete={handleAnimationComplete}
+                                className="text-2xl mb-8"
+                                loop={false}
+                                loopDelay={2}
+                                focusOnHover={false}
+                                fromColor="#155eff"
+                            />
                         </div>
 
                         <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
@@ -79,7 +97,7 @@ function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
                             <h2 className="text-center">Questions Breakdown:</h2>
                         </div>
                     </div>
-                </div>
+                </SpotlightCard>
 
                 <div className="flex gap-10">
                         <button type="button" onClick={resetQuiz} className="bg-[#155EEF] rounded-4xl text-white font-light p-4 px-8 shadow-xl">Try Again</button>

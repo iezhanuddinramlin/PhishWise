@@ -1,4 +1,10 @@
 import { useState, useEffect } from "react"
+import BlurText from "./animations/BlurText"
+import SpotlightCard from "./ui/SpotlightCard";
+
+const handleAnimationComplete = () => {
+  console.log('Animation completed!');
+};
 
 function QuizCard ({ question, onNext }) {
 
@@ -8,7 +14,7 @@ function QuizCard ({ question, onNext }) {
         if (selectedAnswer !== null) {
             const timer = setTimeout (() => {
                 onNext(selectedAnswer === question.answer)
-            }, 3000)
+            }, 5000)
 
             return () => clearTimeout(timer)
         }
@@ -27,26 +33,74 @@ function QuizCard ({ question, onNext }) {
     function outcomeScreen() {
         return (
             <div className="flex flex-col items-center gap-6">
-                        <h2 className="font-bold text-3xl">
-                            {selectedAnswer === question.answer
+                        
+                        <BlurText
+                            text={selectedAnswer === question.answer
                                 ? "Correct!"
                                 : "Incorrect!"
                             }
-                        </h2>
-
-                        <p className="font-extralight text-lg">{question.explanation}</p>
+                            effect="tilt"
+                            animateBy="letters"
+                            direction="bottom"
+                            staggerFrom="start"
+                            trigger="view"
+                            delay={10}
+                            stepDuration={0.45}
+                            blur={8}
+                            distance={40}
+                            onAnimationComplete={handleAnimationComplete}
+                            className="text-2xl mb-8"
+                            loop={false}
+                            loopDelay={2}
+                            focusOnHover={false}
+                            fromColor="#155eff"
+                        />
+                        <BlurText
+                            text={question.explanation}
+                            effect="tilt"
+                            animateBy="letters"
+                            direction="bottom"
+                            staggerFrom="start"
+                            trigger="view"
+                            delay={10}
+                            stepDuration={0.45}
+                            blur={8}
+                            distance={40}
+                            onAnimationComplete={handleAnimationComplete}
+                            className="text-2xl mb-8"
+                            loop={false}
+                            loopDelay={2}
+                            focusOnHover={false}
+                            fromColor="#155eff"
+                        />
                     </div>
         )
     }
 
     return (
-        <>
-            <div className="bg-[#2F578C] rounded-4xl p-10 mx-40 shadow-xl">
+        <><SpotlightCard className="rounded-4xl p-10 mx-40 shadow-xl" theme="dark" spotlightColor="#ffffff" intensity={0.15} spotlightSize={240} softness={0.7} shape="circle" borderGlow={0.6} proximity={80} smoothing={0.3} grain={0} ambient={false} flare>
+            
                 {selectedAnswer === null && (
                     <div>
-                        <div className="flex flex-col items-center gap-6">
-                            <h1 className="font-extralight text-2xl">Look closely at the email below. What seems suspicious about it?</h1>
-
+                        <div className="flex flex-col items-center">
+                            <BlurText
+                                text="Look closely at the email below. What seems suspicious about it?"
+                                effect="tilt"
+                                animateBy="letters"
+                                direction="bottom"
+                                staggerFrom="start"
+                                trigger="view"
+                                delay={10}
+                                stepDuration={0.45}
+                                blur={8}
+                                distance={40}
+                                onAnimationComplete={handleAnimationComplete}
+                                className="font-extralight text-2xl mb-8"
+                                loop={false}
+                                loopDelay={2}
+                                focusOnHover={false}
+                                fromColor="#155eff"
+                            />
                             <img className="w-4xl rounded-2xl shadow-xl" src={question.image} alt="Quiz Email" />
                         </div>
                         <div id="answerbuttons" className="mt-5">
@@ -56,7 +110,7 @@ function QuizCard ({ question, onNext }) {
                 )}
 
                 {selectedAnswer !== null && outcomeScreen()}
-            </div>
+            </SpotlightCard>
         </>
     )
 }
