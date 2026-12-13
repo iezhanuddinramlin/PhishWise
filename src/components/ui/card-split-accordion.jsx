@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, MotionConfig } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 import useMeasure from 'react-use-measure';
+import FAQentry from '../../data/FAQ.js';
 
 const springTransition = {
   type: 'spring',
@@ -9,39 +10,6 @@ const springTransition = {
   damping: 50,
   mass: 1,
 };
-
-const DEFAULT_ITEMS = [
-  {
-    id: 1,
-    title: 'What is Interaction Design?',
-    content:
-      'Interaction design focuses on creating engaging interfaces with well-thought-out behaviors and actions.',
-  },
-  {
-    id: 2,
-    title: 'Principles & Patterns',
-    content:
-      'Fundamental guidelines and repeated solutions that ensure consistency and usability in design.',
-  },
-  {
-    id: 3,
-    title: 'Usability & Accessibility',
-    content:
-      'Designing experiences that are easy to use and accessible to people of all abilities.',
-  },
-  {
-    id: 4,
-    title: 'Prototyping & Testing',
-    content:
-      'Rapid experimentation and validation of ideas through prototypes and real user testing.',
-  },
-  {
-    id: 5,
-    title: 'UX Optimisation',
-    content:
-      'Improving user experience by analyzing behavior and refining interactions over time.',
-  },
-];
 
 const AccordionItem = ({
   item,
@@ -150,7 +118,7 @@ const AccordionItem = ({
 };
 
 export const AccordionApp = ({ items }) => {
-  const defaultItems = items ?? DEFAULT_ITEMS;
+  const defaultItems = items ?? FAQentry;
 
   const [openId, setOpenId] = useState(null);
 

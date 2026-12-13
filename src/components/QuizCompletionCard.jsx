@@ -3,6 +3,17 @@ import { Link } from "react-router-dom"
 import DonutScore from "./ui/donut-chart.jsx"
 import BlurText from "./animations/BlurText"
 import SpotlightCard from "./ui/SpotlightCard"
+import { motion } from "motion/react"
+
+const secondVariants = {
+    hidden: { opacity: 0, y: 16, scale: 0.93 },
+    show: {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      transition: { type: 'spring', damping: 22, stiffness: 120, delay: 1.35 },
+    },
+  };
 
 const handleAnimationComplete = () => {
   console.log('Animation completed!');
