@@ -1,7 +1,7 @@
 const Articles = [
     {
         id: 1,
-        slug: "identify-phishing-emails",
+        slug: "how-to-identify-phishing-emails",
         title: "How to Identify Phishing Emails",
         category: "Email Security",
         description: "Learn how to recognise suspicious emails and protect yourself from phishing attacks.",
@@ -71,6 +71,88 @@ const Articles = [
                     }
                 ]
             }
+        ]
+    },
+    {
+        id: 2,
+        slug: "how-to-spot-suspicious-links",
+        title: "How to Spot Suspicious Links",
+        category: "Website and URL Security",
+        description: "Learn how to spot malicious patterns before clicking any URL links from the internet.",
+        content: [
+            {
+                heading: "Why do links matter?",
+                content: [
+                    "The majority of phishing attempts end with a fake login page. It can perfectly replicate the colours, layout and logo of your university, so the appearance alone will not tell you it is fake.",
+                    "Dhamija and hearts (2006), found that many consumers were tricked by convincing fake websites to fool many people, because they ignored browser’s security alert and judged the site based only on how it looks.",
+                    "Quick skill: reading a web address, beats most of the scams."
+                ]
+            },
+            {
+                heading: "How to read a web address",
+                content: [
+                    "Example: https://portal.uni.example/student:",
+                    "- https:// : Clearly means the connection is encrypted",
+                    "- portal. : is a subdomain.",
+                    "- uni.example : Is the domain, which tells who owns the website.",
+                    "- /student: The page on that site.",
+                    "Note: For the UK universities look at the name before.ac.uk."
+                ]
+            },
+            {
+                heading: "Red Flags",
+                content: [
+                    "Your university name is in the wrong place: At the start of a different domain or after the /.",
+                    "Look like domains: One letter swapped (unl for uni) or extra letters/ words added (uni-login).",
+                    "Shortened links: This completely hides the destination."
+                ]
+            },
+            {
+                heading: "Scenario",
+                content: "You receive an email which says your campus WiFi access run out today, with link that reads login.uni.example. You press and pause it, the preview shows https: //uni.example.wifi-renwtest/login. You found that is not your university WiFi, check the university Wi-Fi status directly through the university website."
+            },
+
+        ]
+    },
+    {
+        id: 3,
+        slug: "how-cybercriminal-use-urgency-and-impersonation",
+        title: "How Cybercriminal Use Urgency and impersonation",
+        category: "Social Engineering",
+        description: "Learn how cybercriminals use social engineering exploitation for their leverage.",
+        content: [
+            {
+                heading: "How?",
+                content: [
+                    "Not every cyber-attack requires sophisticated technology. Most of the attackers just need you to trust the wrong person.  Tricking people into giving over information or doing something risky, this is called social engineering. Scammers sometimes pretend to be someone you trust, such as your university IT department, your bank or professor.",
+                    "They may contact you via different platform, for instance email, text, phone, Teams or by WhatsApp. Additionally, phishing messages typically include multiple convincing methods simultaneously (Ferreira, Coventry and Lenzini 2015)."
+                ]
+            },
+            {
+                heading: "Scenario",
+                content: [
+                    "You received a message from “module leader”, that they are tied up in a meeting and need a quick help to purchase £50 worth gift cards as prizes for students and forward the codes? and they will pay you the amount back.",
+                    "The authority, helpfulness and no easy way to check if it is real. It is a typical scam message. The university staff will never ask for purchasing gift cards. Contact the department or speak to them directly."
+                ]
+            },
+            {
+                heading: "Evidence from Research:",
+                content: [
+                    "According to Auton and Sturman (2025), The people who had more time to evaluate phishing emails were better at identifying phishing emails. However, having less time did not influence the effectiveness of individual techniques. Moreover, according to Ferreira and Teles (2019), the most common types of manipulative techniques that are used in phishing emails include emotions, authority and trust appeals."
+                ]
+            },
+            {
+                heading: "Stay Safe and Report",
+                content: [
+                    "- Always check who you are dealing with.",
+                    "Treat urgency request as a reason to slow down.",
+                    "Never share any personal details like login bank details just because you received a request to do.",
+                    "Be careful of any messages involving secret payment or gift cards.",
+                    "Report any impersonation to your university IT desk.",
+                    "Note: Always check yourself for anything that sounds important and urgent."
+                ]
+            }
+
         ]
     }
 ]
