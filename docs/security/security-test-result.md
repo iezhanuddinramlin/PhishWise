@@ -24,8 +24,24 @@ Sec-01-01 <img width="1835" height="971" alt="Screenshot 2026-12-07 223256" src=
 Sec-01-02 <img width="1919" height="917" alt="Screenshot 2026-12-07 223829" src="https://github.com/user-attachments/assets/52266068-894d-4afa-9821-51eacb246f0b" />
 Sec-01-03 <img width="1902" height="967" alt="Screenshot 2026-12-07 223013" src="https://github.com/user-attachments/assets/3234e997-4d38-4eac-bb13-eb5a5b6b37ec" />
 Sec-01-04 <img width="1915" height="909" alt="Screenshot 2026-12-07 230225" src="https://github.com/user-attachments/assets/f5c13d31-825a-4249-a5fd-1cd21de8911c" />
+### Sec-01 suspiciouslinks.html - Retesting results
+## Date 12/12/2026
+## File: Suspicious links
+## Method: VS Code
+In the educational page page, all 3 previously identified non-reserved domains remain unchanged.
+Pease replace the domains with reserved fictional .example domain
+ Retest outcome: fail
+ responsible for correction: developers
+ # Retest Evidence : 
+ <img width="940" height="550" alt="image" src="https://github.com/user-attachments/assets/bac621d2-1b55-4d73-9eca-81d1fd3500ef" />
+ <img width="940" height="543" alt="image" src="https://github.com/user-attachments/assets/6c2d4a40-60dd-4768-acdd-dd365c387b31" />
+<img width="940" height="545" alt="image" src="https://github.com/user-attachments/assets/dfd33689-ce98-4fad-8132-8f8135b983ec" />
 
-## SEC-05 Third-Party Libraries
+
+
+
+
+##### SEC-05 Third-Party Libraries
 
 Date: 12/12/2026
 Role: Cyber Security Consultant
@@ -58,7 +74,7 @@ Developer to add integrity attributes to all Bootstrap links.
 
 Retesting
 
-After the developers update the pages, recheck all 7 pages to confirm that the CSS and JS both use version 5.3.9 and that every Bootstrap link has an integrity attribute.
+After the developers update the pages, all 7 pages to confirm that the CSS and JS both use version 5.3.9 and that every Bootstrap link has an integrity attribute.
 ### Status
 Pass with recommendations
 
