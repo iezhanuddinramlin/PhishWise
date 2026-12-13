@@ -38,6 +38,28 @@ Pease replace the domains with reserved fictional .example domain
 <img width="940" height="545" alt="image" src="https://github.com/user-attachments/assets/dfd33689-ce98-4fad-8132-8f8135b983ec" />
 
 
+### Sec-02: JavaScrip 
+## Date: 13/12/2026
+## Method: VS Code and Microsoft Edge DevTools
+## Result: Pass
+On static testing only One innerHTML occurrence in main.js in line 6 uses predefined template paths.
+There is no user-controlled input or script references identified.
+However, 4 textContent uses were found in the code. There were no matches for document, outerHTML and also for insertAdjacentHTML.
+On quiz page 4 passes identified, such as loading, feedback, reset and progrissin.
+First attempt scoring 8/9, then re-completing the quiz with 9/9 score confirms the normal website behaviour.
+There was no JavaScript error observed in the website.
+## Evidence
+Source serach and reviw screenshots
+<img width="940" height="307" alt="image" src="https://github.com/user-attachments/assets/45da27c8-0870-48f7-9f80-3d61a8a79b27" />
+<img width="940" height="292" alt="image" src="https://github.com/user-attachments/assets/598d3525-d17b-425a-b936-ad3f7b8ab5fb" />
+<img width="940" height="488" alt="image" src="https://github.com/user-attachments/assets/2747fc60-4602-4862-9ea3-69d56356b4f3" />
+<img width="940" height="268" alt="image" src="https://github.com/user-attachments/assets/02473a9e-c937-4546-8c54-3c7d7aea4025" />
+<img width="940" height="321" alt="image" src="https://github.com/user-attachments/assets/ca9c2baa-254d-42a1-8aba-559091ee23b4" />
+<img width="940" height="311" alt="image" src="https://github.com/user-attachments/assets/ffa4c342-18d7-4b06-8c1f-51b2e122fc57" />
+
+Quiz compeletion and reset evidence
+<img width="940" height="345" alt="image" src="https://github.com/user-attachments/assets/daaf3e82-15d4-4c5d-96b0-b0ad3451a1db" />
+
 
 
 
