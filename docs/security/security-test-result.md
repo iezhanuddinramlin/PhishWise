@@ -63,7 +63,7 @@ Quiz compeletion and reset evidence
 
 
 
-##### SEC-05 Third-Party Libraries
+## SEC-05 Third-Party Libraries
 
 Date: 12/12/2026
 Role: Cyber Security Consultant
@@ -117,3 +117,49 @@ Retesting will be completed after the developers update the links. All files wil
 
 ### Evidence
 Sec-05-01<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/f07904ce-20e6-4130-933c-65a03cba801f" />
+
+
+## SEC-06 Quiz Security and Error Handling
+
+Date: 13/12/2026
+Role: Cyber Security Consultant
+Environment: Localhost 
+Browser: Microsoft Edge
+
+### File tested
+quiz.html
+
+Expected result: Unexpected interaction does not cause unsafe behaviour
+
+### Actual Result for the Testing
+I opened the quiz HTML file in my browser and opened the developer console so I could watch for errors while I tested.
+
+First I checked what happens if you double-click things. When I double-clicked an answer, the feedback only showed once and the score didn't count it twice. When I double-clicked the Next Question button, it went to the next question and didn't skip one, so only one click was registered.
+
+Next I pressed F5 to refresh in the middle of the quiz. The quiz restarted cleanly from the beginning with nothing left over from before.
+
+Then I pressed the browser's Back button partway through. Because it's a local file, it took me out of the page to File Explorer. When I opened the quiz again, it started fresh.
+
+The console showed no errors at any point during testing and stayed on "No issues" the whole time.
+
+Overall, the quiz handled double-clicks, refreshing and the Back button without breaking, and every result matched what I expected.
+| Test | Result |
+|---|---|
+| Double-click an answer button | Feedback shown once, no double count |
+| Double-click Next Question | Moved to next question, no skip |
+| Refresh (F5) mid-quiz | Quiz restarted cleanly |
+| Back button mid-quiz | Left page; quiz restarted on return |
+| Browser console | No errors |
+
+### Status
+Pass
+
+### Recommendation
+No actions required. All the quiz tests passeed
+
+### Retesting
+Resets if quiz code changes 
+
+### Evidence
+<img width="940" height="434" alt="image" src="https://github.com/user-attachments/assets/257ae458-b034-49ba-8b3e-481674156788" />
+<img width="959" height="444" alt="image" src="https://github.com/user-attachments/assets/d2c50ed0-9d12-4222-a5cf-d07c3dab6bec" />
