@@ -63,6 +63,62 @@ Quiz compeletion and reset evidence
 
 
 
+
+## SEC-03: User Privacy Testing
+### Date: 13/12/2026
+### Tool used: VS Code, live server and Developer Tools
+### Test Result: Pass
+I tested PhishWise website in order to check weather unnecessary personal data or
+quiz responses were collected, transmitted or stored.
+The table below shows the security test checks that carried out including test result
+and status weather is pass or fail.
+
+## Tabele
+
+Security check	      Result   	            Status
+1- Cookies          	   0 entries	         pass
+2- Quiz Completion      	9/9	              pass
+3- Source code	     There is no active 
+                  tracking code found      pass
+4- Fetch/XHR	      0 of 57 requests	       pass
+5- SessionStorage	   Live server:
+                  only showed flag	        pass
+6- LocalStorage	       0 entries           pass
+7- External Request	 18 recognised
+                      Bootstrap
+                      CDN requests	        pass
+8- IndexedDB		       No database found     pass
+9- POST request	     0 of 57 requests	     pass
+
+### Results and Suggestions
+Local HTML templates are retrieved using the get() function. The analytics reference is just a gitignore comment. There is no personal information in the Session Storage item, which seems to be connected to Live Server. 
+# Recommended Action
+To minimise dependency on outside services, I recommend hosting Bootstrap libraries locally (not mandatory to do).
+# Note:
+During local testing in Developer Tools, I didn't come across any identified of unnecessary storage pf personal data or transmission of quiz answers. Also, all 18 external requests were identified Bootstrap resources.
+## Test Evidence
+Sec-0301: <img width="940" height="214" alt="image" src="https://github.com/user-attachments/assets/0aef65c7-96f9-4e34-9704-f1bd97d06cc0" />
+Sec-03-02: <img width="940" height="291" alt="image" src="https://github.com/user-attachments/assets/81756b2f-881e-414e-81c7-e57642d20b34" />
+Sec-03-03: <img width="939" height="243" alt="image" src="https://github.com/user-attachments/assets/3dcf1bd9-054b-4c2a-90c7-34fd54091994" />
+Sec-03-04: <img width="940" height="418" alt="image" src="https://github.com/user-attachments/assets/0ba3cf1a-9115-4803-a17d-a5779758f86d" />
+Sec-03-05: <img width="940" height="334" alt="image" src="https://github.com/user-attachments/assets/7d32f19b-b535-4f9a-af6a-4470632712d7" />
+Sec-03-06: <img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/1750c2cc-a684-42d6-9d15-0e79fd380dd6" />
+Sec-03-07: <img width="940" height="489" alt="image" src="https://github.com/user-attachments/assets/2db4baae-e8e4-43a6-a835-16e6b545a618" />
+
+
+
+
+
+#### Sec-04: HTTPS Security--> NOT COMPLETED
+
+
+
+
+
+
+
+
+
 ## SEC-05 Third-Party Libraries
 
 Date: 12/12/2026
