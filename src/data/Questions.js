@@ -98,7 +98,7 @@ const questions = [
         image: apple_R,
         options: ["Real", "Fake"],
         answer: 0,
-        explanation: "This is fake as it's got signs of urgency, asks for important documents that your employer would not ask you out of the blue."
+        explanation: "This is real email as it has legitimate email domain coming from the sender."
     }
 ]
 

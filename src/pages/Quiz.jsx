@@ -32,13 +32,13 @@ function Quiz () {
                     </div>
 
                     <div className="flex justify-between mx-10">
-                        <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-2 m-6">
+                        <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-4 m-6">
                             <p className="font-bold">
                                 Question {Questions[currentQuestion].id}/9
                             </p>
                         </div>
 
-                        <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-2 m-6">
+                        <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-4 m-6">
                             <p className={`font-bold ${Questions[currentQuestion].colourcode}`}>
                                 {Questions[currentQuestion].level}
                             </p>

@@ -47,21 +47,21 @@ function FAQ () {
     return (
         <>
             <div className="flex justify-between m-20">
-                <div className="flex flex-col gap-5 mx-20">
-                <motion.h1 variants={headlineContainerVariants} initial="hidden" animate="show">
-                    <motion.span variants={headlineLineVariants} className="block will-change-transform">
-                        <h1 className="text-5xl font-extrabold">Frequently Asked Questions</h1>
-                    </motion.span>
-                </motion.h1>
+                <div className="flex flex-col mx-20 justify-center">
+                    <motion.h1 variants={headlineContainerVariants} initial="hidden" animate="show">
+                        <motion.span variants={headlineLineVariants} className="block will-change-transform">
+                            <h1 className="text-6xl font-extrabold">Frequently Asked Questions</h1>
+                        </motion.span>
+                    </motion.h1>
 
-                <motion.p
-                variants={subtitleVariants}
-                initial="hidden"
-                animate="show"
-                className="mt-5 max-w-[400px] text-[14.5px] leading-[1.65] font-normal text-pretty text-white/65 will-change-transform sm:text-[15px] 2xl:max-w-md 2xl:text-lg"
-                >
-                    <p>Find answers to the most popular questions we get.</p>
-                </motion.p>
+                    <motion.p
+                    variants={subtitleVariants}
+                    initial="hidden"
+                    animate="show"
+                    className="mt-5 max-w-[400px] text-[14.5px] leading-[1.65] font-normal text-pretty text-white/65 will-change-transform sm:text-[15px] 2xl:max-w-md 2xl:text-lg"
+                    >
+                        <p className="text-md">Find answers to the most popular questions we get.</p>
+                    </motion.p>
                 </div>
 
                 <motion.div variants={accordionVariants} initial="hidden" animate="show" className="flex justify-center md:w-1/2">

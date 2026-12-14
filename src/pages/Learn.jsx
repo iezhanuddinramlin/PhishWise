@@ -28,9 +28,9 @@ function Learn() {
             <motion.div variants={secondVariants} initial="hidden" animate="show">
                 <ArticlesCard
                     header={{
-                        heading: "Explore Our Learning Resources",
+                        heading: "Explore Our Articles",
                         description: "Read informative guides to learn more about phishing and online safety.",
-                        ctaText: "See all articles",
+                        ctaText: "",
                         ctaHref: "#",
                     }}
                     posts={Articles}

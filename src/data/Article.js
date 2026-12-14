@@ -117,7 +117,7 @@ const Articles = [
                 heading: "Red Flags",
                 content: [
                     "Your university name is in the wrong place: At the start of a different domain or after the /.",
-                    "Look like domains: One letter swapped (unl for uni) or extra letters/ words added (uni-login).",
+                    "Look like domains: One letter swapped (unl for uni) or extra letters/words added (uni-login).",
                     "Shortened links: This completely hides the destination."
                 ]
             },
@@ -125,7 +125,7 @@ const Articles = [
                 sectionID: "scenario",
                 heading: "Scenario",
                 content: [
-                    "You receive an email which says your campus WiFi access run out today, with link that reads login.uni.example. You press and pause it, the preview shows https: //uni.example.wifi-renwtest/login. You found that is not your university WiFi, check the university Wi-Fi status directly through the university website."
+                    "You receive an email which says your campus WiFi access run out today, with link that reads login.uni.example. You press and pause it, the preview shows https://uni.example.wifi-renwtest/login. You found that is not your university WiFi, check the university Wi-Fi status directly through the university website."
                 ]    
             },
 

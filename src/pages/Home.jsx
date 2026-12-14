@@ -52,14 +52,14 @@ function Home () {
                             <div className="flex flex-col p-6 gap-6">
                                 <div className="flex gap-6">
                                     <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-4">
-                                        <p>Questions 1/10</p>
+                                        <p>Questions 1/9</p>
                                     </div>
                                     <div className="bg-white/30 backdrop-blur-lg rounded-4xl border border-white/20 shadow-xl p-4">
                                         <p className="text-[#01C43F]">● Beginner</p>
                                     </div>
                                 </div>
-                                <h2 className="text-2xl font-medium">Can you recognise a suspicious email?</h2>
-                                <p className="text-2xl font-extralight">Build you phishing awareness one question at a time.</p>
+                                <h2 className="text-3xl font-bold">Can you recognise a suspicious email?</h2>
+                                <p className="text-xl font-extralight">Build you phishing awareness one question at a time.</p>
                             </div>
                         </div>
 
@@ -95,7 +95,7 @@ function Home () {
 
             <hr className="my-12 h-px border-t-0 bg-transparent bg-gradient-to-r from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400" />
 
-            <div className="flex justify-center gap-20 items-center">
+            <div className="flex justify-center gap-40 items-center">
                 <div>
                     <Pattern />
                 </div>
