@@ -34,6 +34,7 @@ function QuizCard ({ question, onNext }) {
         return (
             <div className="flex flex-col items-center gap-6">
                         
+                        <div className="font-bold">
                         <BlurText
                             text={selectedAnswer === question.answer
                                 ? "Correct!"
@@ -55,6 +56,7 @@ function QuizCard ({ question, onNext }) {
                             focusOnHover={false}
                             fromColor="#155eff"
                         />
+                        </div>
                         <BlurText
                             text={question.explanation}
                             effect="tilt"

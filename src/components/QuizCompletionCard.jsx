@@ -5,13 +5,23 @@ import BlurText from "./animations/BlurText"
 import SpotlightCard from "./ui/SpotlightCard"
 import { motion } from "motion/react"
 
+const titleVariants = {
+    hidden: { opacity: 0, y: 16, scale: 0.93 },
+    show: {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      transition: { type: 'spring', damping: 22, stiffness: 120, delay: 0.2 },
+    },
+  };
+
 const secondVariants = {
     hidden: { opacity: 0, y: 16, scale: 0.93 },
     show: {
       opacity: 1,
       y: 0,
       scale: 1,
-      transition: { type: 'spring', damping: 22, stiffness: 120, delay: 1.35 },
+      transition: { type: 'spring', damping: 22, stiffness: 120, delay: 0.4 },
     },
   };
 
@@ -63,43 +73,24 @@ function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
 
                         <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
 
-                        <div className="flex flex-col items-center gap-6 p-6">
-                            <BlurText
-                                text={displayUserLevel(score)}
-                                effect="tilt"
-                                animateBy="letters"
-                                direction="bottom"
-                                staggerFrom="start"
-                                trigger="view"
-                                delay={10}
-                                stepDuration={0.45}
-                                blur={8}
-                                distance={40}
-                                onAnimationComplete={handleAnimationComplete}
-                                className="text-2xl mb-8"
-                                loop={false}
-                                loopDelay={2}
-                                focusOnHover={false}
-                                fromColor="#155eff"
-                            />
-                            <BlurText
-                                text={displayUserDescription(score)}
-                                effect="tilt"
-                                animateBy="letters"
-                                direction="bottom"
-                                staggerFrom="start"
-                                trigger="view"
-                                delay={10}
-                                stepDuration={0.45}
-                                blur={8}
-                                distance={40}
-                                onAnimationComplete={handleAnimationComplete}
-                                className="text-2xl mb-8"
-                                loop={false}
-                                loopDelay={2}
-                                focusOnHover={false}
-                                fromColor="#155eff"
-                            />
+                        <div className="flex flex-col items-center gap-10 p-6">
+                            <motion.div variants={titleVariants} initial="hidden" animate="show">
+                                
+                                <h1 className={`text-4xl font-bold ${
+                                    displayUserLevel(score) === "Beginner"
+                                        ? "text-green-500"
+                                        : displayUserLevel(score) === "Amateur"
+                                        ? "text-yellow-400"
+                                        : "text-red-500"
+                                }`}>
+                                    {displayUserLevel(score)}
+                                </h1>
+
+                            </motion.div>
+
+                            <motion.div variants={titleVariants} initial="hidden" animate="show">
+                                <h2 className="text-xl font-normal">{displayUserDescription(score)}</h2>
+                            </motion.div>
                         </div>
 
                         <div className="h-[250px] min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400"></div>
