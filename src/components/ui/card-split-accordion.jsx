@@ -86,8 +86,8 @@ const AccordionItem = ({
             onClick={() => setOpenId(isOpen ? null : item.id)}
             className="flex w-full cursor-pointer items-center justify-between px-[12px] py-[10px]"
           >
-            <div className="flex items-center gap-[12px]">
-              <span className="text-sm font-bold text-white md:text-lg">
+            <div className="flex items-center gap-[12px] text-left">
+              <span className="text-left text-sm font-bold text-white md:text-lg">
                 {item.title}
               </span>
             </div>

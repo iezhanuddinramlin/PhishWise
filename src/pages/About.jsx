@@ -1,6 +1,7 @@
 import { motion } from "motion/react"
 import ProfileCard from "@/components/ui/ProfileCard"
 import PhishWiseLogo from "../assets/P.png"
+import TeamMembers from "../data/TeamMembers.js";
 
 const headlineContainerVariants = {
 hidden: { opacity: 0 },
@@ -96,33 +97,38 @@ function About () {
 
                   <hr className="my-12 h-px border-t-0 bg-transparent bg-gradient-to-r from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400" />
 
-                    <div>
-                        <div className="flex flex-col items-center">
-                            <h1 className="text-3xl font-bold">Meet the Team</h1>
-                            <h2 className="text-lg font-light">The brain, the mastermind and the people behind PhishWise.</h2>
-                        </div>
+                  <div className="flex flex-col justify-center gap-6">
+                    <div className="flex flex-col items-center">
+                        <h1 className="text-3xl font-bold">Meet the Team</h1>
+                        <h2 className="text-lg font-light">The brain, the mastermind and the people behind PhishWise.</h2>
                     </div>
-
-                    <ProfileCard
-                    name="Javi A. Torres"
-                    title="Software Engineer"
-                    handle="javicodes"
-                    status="Online"
-                    contactText="Contact"
-                    avatarUrl="/path/to/portrait.png"
-                    iconUrl="/assets/demo/iconpattern.png"
-                    holo={0.8}
-                    glare={0.5}
-                    tiltStrength={12}
-                    parallax={8}
-                    radius={16}
-                    enableTilt
-                    intro
-                    showUserInfo
-                    enableMobileTilt={false}
-                    theme="dark"
-                    onContactClick={() => console.log('Contact clicked')}
-                    />
+                  
+                    <div className="flex flex-wrap justify-center gap-20">
+                      {TeamMembers.map((member) => (
+                        <ProfileCard
+                        key={member.id}
+                        name={member.name}
+                        title={member.title}
+                        handle={member.handle}
+                        status={member.status}
+                        contactText="Contact"
+                        avatarUrl={member.avatarUrl}
+                        iconUrl="/assets/demo/iconpattern.png"
+                        holo={0.8}
+                        glare={0.5}
+                        tiltStrength={12}
+                        parallax={8}
+                        radius={16}
+                        enableTilt
+                        intro
+                        showUserInfo
+                        enableMobileTilt={false}
+                        theme="dark"
+                        onContactClick={() => console.log('Contact clicked')}
+                        />
+                      ))}
+                    </div>
+                  </div>
             
                 </main>
               </div>

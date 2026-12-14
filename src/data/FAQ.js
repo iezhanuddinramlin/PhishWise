@@ -1,7 +1,7 @@
 const FAQentry = [
     {
         id: 1,
-        title: "What is Phishing?",
+        title: "What is phishing?",
         content: "Phishing is when a scammer sends you a fake email, text or call made to look like it's from someone you trust. They want you to hand over your login, personal details or money. When it comes by text it's called smishing, and when it's a phone call it's called vishing.",
     },
     {

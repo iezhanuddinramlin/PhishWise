@@ -1,8 +1,8 @@
-import ComputerLogo from "../assets/ComputerLogo.png"
 import ArgosEmail from "../assets/quiz/Argos_R.jpg"
 import SpotlightCard from '../components/ui/SpotlightCard'
 import HeroSection from "../components/Hero.jsx"
 import SpecularButton from "../components/ui/SpecularButton"
+import { Pattern } from "../components/ExploreArticlesCarousel"
 import { Link } from "react-router-dom"
 import { motion } from "motion/react";
 
@@ -95,10 +95,14 @@ function Home () {
 
             <hr className="my-12 h-px border-t-0 bg-transparent bg-gradient-to-r from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400" />
 
-            <div>
-                <div className="flex flex-col items-center">
-                    <h1 className="text-3xl font-bold">Explore our Articles</h1>
-                    <h2 className="text-lg font-light">Read informative guides to learn more about phishing and online safety.</h2>
+            <div className="flex justify-center gap-20 items-center">
+                <div>
+                    <Pattern />
+                </div>
+
+                <div className="flex flex-col items-center text-left gap-6">
+                    <h1 className="text-left text-6xl font-bold">Explore our Articles</h1>
+                    <h2 className=" text-left text-lg font-light text-white/60">Read informative guides to learn more about phishing and online safety.</h2>
                 </div>
             </div>
         </>

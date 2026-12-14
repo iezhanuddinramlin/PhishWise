@@ -1,8 +1,16 @@
+import ActOfUrgencyLogo from "../assets/articleimages/act_of_urgency_logo.jpg"
+import PhishingEmailLogo from "../assets/articleimages/phishing_email_logo.png"
+import SuspiciousLinkLogo from "../assets/articleimages/suspicious_link.png"
+
 const Articles = [
     {
         id: 1,
         slug: "how-to-identify-phishing-emails",
         title: "How to Identify Phishing Emails",
+        image: PhishingEmailLogo,
+        url: [
+            "https://doi.org/10.1016/j.cose.2022.102937"
+        ],
         category: "Email Security",
         description: "Learn how to recognise suspicious emails and protect yourself from phishing attacks.",
         sections: [
@@ -35,7 +43,7 @@ const Articles = [
                         description: "Link that mentions or says one thing then redirects to somewhere else."
                     },
                     {
-                        title: "Pressure to act:",
+                        title: "Pressure to act",
                         description: "Words like “your account will be suspended today”, are signs to stop you thinking."
                     }
                 ]
@@ -52,7 +60,7 @@ const Articles = [
             },
             {
                 sectionID: "stay-safe-and-report-it",
-                heading: "Stay Safe and Report It:",
+                heading: "Stay Safe and Report It",
                 content: [
                     "Pause before clicking open or reply.",
                     "Turn on multi-factor authentication wherever possible.",
@@ -64,16 +72,12 @@ const Articles = [
                 sectionID: "test-your-knowledge",
                 heading: "Test Your Knowledge",
                 content: [
-                    {
-                        question: "You receive an email from Student Finance, using your full name and asking you to confirm your bank details on an attached form within 24 hours. What is the biggest red flag?",
-                        options: [
-                            "A) It mentions Student Finance",
-                            "B) It uses your full name",
-                            "C) It asks for your bank details through an attachment with a deadline."
-                        ],
-                        answer: "C",
-                        explanation: "Scammers can identify your name easily, which proves nothing. A tight deadline and a surprise request for bank details is the real red flag."
-                    }
+                    "You receive an email from Student Finance, using your full name and asking you to confirm your bank details on an attached form within 24 hours. What is the biggest red flag?",
+                    "A) It mentions Student Finance",
+                    "B) It uses your full name",
+                    "C) It asks for your bank details through an attachment with a deadline.",
+                    "The answer is C.",
+                    "Scammers can identify your name easily, which proves nothing. A tight deadline and a surprise request for bank details is the real red flag.",
                 ]
             }
         ]
@@ -82,6 +86,8 @@ const Articles = [
         id: 2,
         slug: "how-to-spot-suspicious-links",
         title: "How to Spot Suspicious Links",
+        image: SuspiciousLinkLogo,
+        url: [],
         category: "Website and URL Security",
         description: "Learn how to spot malicious patterns before clicking any URL links from the internet.",
         sections: [
@@ -90,7 +96,7 @@ const Articles = [
                 heading: "Why do links matter?",
                 content: [
                     "The majority of phishing attempts end with a fake login page. It can perfectly replicate the colours, layout and logo of your university, so the appearance alone will not tell you it is fake.",
-                    "Dhamija and hearts (2006), found that many consumers were tricked by convincing fake websites to fool many people, because they ignored browser’s security alert and judged the site based only on how it looks.",
+                    "Dhamija and Hearts (2006), found that many consumers were tricked by convincing fake websites to fool many people, because they ignored browser’s security alert and judged the site based only on how it looks.",
                     "Quick skill: reading a web address, beats most of the scams."
                 ]
             },
@@ -99,10 +105,10 @@ const Articles = [
                 heading: "How to read a web address",
                 content: [
                     "Example: https://portal.uni.example/student:",
-                    "- https:// : Clearly means the connection is encrypted",
-                    "- portal. : is a subdomain.",
-                    "- uni.example : Is the domain, which tells who owns the website.",
-                    "- /student: The page on that site.",
+                    "● https:// : Clearly means the connection is encrypted",
+                    "● portal. : is a subdomain.",
+                    "● uni.example : Is the domain, which tells who owns the website.",
+                    "● /student: The page on that site.",
                     "Note: For the UK universities look at the name before.ac.uk."
                 ]
             },
@@ -129,12 +135,18 @@ const Articles = [
         id: 3,
         slug: "how-cybercriminal-use-urgency-and-impersonation",
         title: "How Cybercriminals Use Urgency and Impersonation",
+        image: ActOfUrgencyLogo,
+        url: [
+            "https://doi.org/10.1108/ICS-07-2024-0163",
+            "https://doi.org/10.1007/978-3-319-20376-8_4",
+            "https://doi.org/10.1016/j.ijhcs.2018.12.004",
+        ],
         category: "Social Engineering",
         description: "Learn how cybercriminals use social engineering exploitation to manipulate their victims.",
         sections: [
             {
-                sectionID: "how",
-                heading: "How?",
+                sectionID: "usage-of-urgency-and-impersonation",
+                heading: "Usage of Urgency and Impersonation",
                 content: [
                     "Not every cyber-attack requires sophisticated technology. Most of the attackers just need you to trust the wrong person.  Tricking people into giving over information or doing something risky, this is called social engineering. Scammers sometimes pretend to be someone you trust, such as your university IT department, your bank or professor.",
                     "They may contact you via different platform, for instance email, text, phone, Teams or by WhatsApp. Additionally, phishing messages typically include multiple convincing methods simultaneously (Ferreira, Coventry and Lenzini 2015)."
@@ -150,7 +162,7 @@ const Articles = [
             },
             {
                 sectionID: "evidence-from-research",
-                heading: "Evidence from Research:",
+                heading: "Evidence from Research",
                 content: [
                     "According to Auton and Sturman (2025), The people who had more time to evaluate phishing emails were better at identifying phishing emails. However, having less time did not influence the effectiveness of individual techniques. Moreover, according to Ferreira and Teles (2019), the most common types of manipulative techniques that are used in phishing emails include emotions, authority and trust appeals."
                 ]
