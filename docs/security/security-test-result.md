@@ -194,6 +194,11 @@ Retesting will be completed after the developers update the links. All files wil
 
 ### Evidence
 Sec-05-01<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/f07904ce-20e6-4130-933c-65a03cba801f" />
+<img width="959" height="465" alt="image" src="https://github.com/user-attachments/assets/8241b279-dab1-4ac3-b90a-f2ef8d701dc4" />
+
+### Retest on final deployed site
+
+I checked the page source of the live site to confirm that the earlier issues had been fixed. There are no longer any Bootstrap or other CDN links, and all scripts and stylesheets now load from the site's own server. This means the earlier issues no longer apply, so this test is a full pass.
 
 
 ## SEC-06 Quiz Security and Error Handling
