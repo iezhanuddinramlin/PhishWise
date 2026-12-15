@@ -105,17 +105,38 @@ Sec-03-05: <img width="940" height="334" alt="image" src="https://github.com/use
 Sec-03-06: <img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/1750c2cc-a684-42d6-9d15-0e79fd380dd6" />
 Sec-03-07: <img width="940" height="489" alt="image" src="https://github.com/user-attachments/assets/2db4baae-e8e4-43a6-a835-16e6b545a618" />
 
+## SEC-04 HTTPS Security
 
+Date: 15/12/2026
+Role: Cyber Security Consultant
+Environment: Deployed site (Vercel) – https://phishwise-chi.vercel.app
+Browser: Google Chrome
 
+Expected result: Working HTTPS and directing to HTTPS
 
+### Actual Result for the Testing
+When I opened the site, the browser's security panel said "Connection is secure," which means any information sent to the site stays private. To check whether HTTPS is working, I typed the address with http:// and found that the browser automatically moved me to the https:// version. DevTools explained why the first request, to http://phishwise-chi.vercel.app/, returned a 307 Internal Redirect with a Location header pointing to https://phishwise-chi.vercel.app/ and a non-authoritative reason of HSTS. This shows that the browser upgraded the connection itself, without ever sending an insecure request to the server, because the site uses HTTP Strict Transport Security. HSTS tells the browser to connect only over HTTPS, so users who type "http" or click an old http link are still sent to the secure version. This confirms that HTTPS is working on the site, which matches the expected result.
 
-#### Sec-04: HTTPS Security--> NOT COMPLETED
+| Test | Result |
+|---|---|
+| Open site with https:// | Connection is secure |
+| Type http:// in address bar | Redirected to https:// |
+| DevTools Network – first request | 307 Internal Redirect, Location: https://phishwise-chi.vercel.app/ |
+| Redirect reason | HSTS |
 
+### Status
+Pass
 
+### Recommendation
+No action required
 
+### Retesting
+Not required
 
+### Evidence
+<img width="953" height="470" alt="image" src="https://github.com/user-attachments/assets/e5155b95-c50a-4af5-aa37-6a89bdbf7aba" />
 
-
+<img width="1568" height="779" alt="image" src="https://github.com/user-attachments/assets/747bc777-9a12-42ca-89d8-03e18102ff65" />
 
 
 
