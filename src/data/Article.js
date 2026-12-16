@@ -87,7 +87,10 @@ const Articles = [
         slug: "how-to-spot-suspicious-links",
         title: "How to Spot Suspicious Links",
         image: SuspiciousLinkLogo,
-        url: [],
+        url: [
+            "https://doi.org/10.1145/3313831.3376168",
+            "https://doi.org/10.1145/1124772.1124861"
+        ],
         category: "Website and URL Security",
         description: "Learn how to spot malicious patterns before clicking any URL links from the internet.",
         sections: [
