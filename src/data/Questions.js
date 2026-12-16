@@ -28,7 +28,7 @@ const questions = [
         image: clash_F,
         options: ["Real", "Fake"],
         answer: 1,
-        explanation: "It is a fake email beacuse of the wrongly spelled email domain. This one can be a hard one especially if you dont know the right spelling for the given domain."
+        explanation: "It is a fake email because of the wrongly spelled email domain. This one can be a hard one especially if you dont know the right spelling for the given domain."
     },
     {
         id: 3,
