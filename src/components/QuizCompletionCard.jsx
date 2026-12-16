@@ -1,7 +1,6 @@
 import Trophy from "../assets/quiz/trophy.png"
 import { Link } from "react-router-dom"
 import DonutScore from "./ui/donut-chart.jsx"
-import BlurText from "./animations/BlurText"
 import SpotlightCard from "./ui/SpotlightCard"
 import { motion } from "motion/react"
 
@@ -39,11 +38,11 @@ function QuizCompletionCard ({ score, totalQuestions, resetQuiz }) {
 
     const displayUserDescription = (score) => {
         if (score <= 3) {
-            return "Great job! You demonstrated great understanding of phishing tactics and able to recognise them with confidence.";
+            return "You are within the baseline of understanding basic phishing tactics and would need to put in more work.";
         } else if (score >= 4 && score <= 6) {
-            return "You performance was satisfactory.";
+            return "Great job! You are able to recognise most phishing tactics, but would still require improvements in recognising more complex ones. Keep practicing!";
         } else if (score >= 7 && score <= 9) {
-            return "WOW!";
+            return "Brilliant! You demonstrated great understanding of phishing tactics and able to recognise them with confidence.";
         }
     }
 
