@@ -1,6 +1,8 @@
 # PhishWise
 
-<img src="https://phishwise-chi.vercel.app/assets/P-D7Lyi48l.png" alt="PhishWise Logo" className="main-logo" width="50"/> 
+<div align="center">
+  <img src="https://phishwise-chi.vercel.app/assets/P-D7Lyi48l.png" alt="PhishWise Logo" className="main-logo" width="150"/> 
+</div>
 
 At PhishWise, we champion privacy and security protection in the online space through educating users to identify phishing tactics and raise awareness regarding concerns around digital security, privacy and ethics.
 
