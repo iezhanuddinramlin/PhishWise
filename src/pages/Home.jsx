@@ -84,7 +84,7 @@ function Home () {
                                     onClick={() => console.log('clicked')} 
                                     className="w-full"
                                 >
-                                Get Started
+                                Get started
                                 </SpecularButton>
                             </Link>
                         </div>
