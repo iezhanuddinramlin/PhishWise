@@ -17,8 +17,7 @@ const questions = [
         image: booking_F,
         options: ["Real", "Fake"],
         answer: 1,
-        explanation: "Details are bare and the phone number on  the bottom is not a business number but a personal phone number. Most companies would have a dedicated landline number starting with 0191. Also doesnt call the user by name just says hi. Vagueness"
-        
+        explanation: "Details are bare and the phone number at the bottom is a personal phone number rathen than a business number. Most companies would have a dedicated landline number starting with 0191, and would not call the user by name and just says hi."
     },
     {
         id: 2,
@@ -58,7 +57,7 @@ const questions = [
         image: Argos_R,
         options: ["Real", "Fake"],
         answer: 0,
-        explanation: "Argos is real as its got verified email domain, does not ask for the user to do anything and is literally a receipt."
+        explanation: "The Argos email is real as it has a verified email domain, does not ask for the user to do anything and is literally a receipt."
     },
     {
         id: 6,
@@ -68,7 +67,7 @@ const questions = [
         image: gambling_F,
         options: ["Real", "Fake"],
         answer: 1,
-        explanation: "It is fake because of the urgency within the email to try and get the user to claim the given offer, which would probably involve the user to share their personal details."
+        explanation: "It is fake because of the urgency within the email to try and get the user to claim the given offer, which would probably involves the user sharing their personal details."
     },
     {
         id: 7,
@@ -78,7 +77,7 @@ const questions = [
         image: greggs_F,
         options: ["Real", "Fake"],
         answer: 1,
-        explanation: "The email domain is fake, and the button is fake as you do not need to sign in to redeem a bake. The user would know its automatically added to their app."
+        explanation: "The email domain and the button is fake as you do not need to sign in to redeem a bake. The user would know it should automatically be added to their app."
     },
     {
         id: 8,
