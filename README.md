@@ -8,6 +8,10 @@ At PhishWise, we champion privacy and security protection in the online space th
 
 The challenge and route than we chose for this project is <strong>Challenge 3</strong> and <strong>Route B.</strong>
 
+Initially, we developed an older version of the website in an older GitHub repository, then moved to a new when after we wrapped the code and logic in React. The older repository can be accessed using the link below to view the commits, comments and branches history:
+
+https://github.com/MatthewLeech76/Computing-Group-Project-Cyber-Consultancy
+
 <h2>Installation</h2>
 
 Firstly, clone the repository by downloading it as .zip and extracting its contents, or by using GitHub CLI by entering this command in your terminal:
